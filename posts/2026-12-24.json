@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-24",
+  "topic": "Pharmacology",
+  "stem": "A 54-year-old man with heart failure is started on a new medication. Two weeks later, he presents with muscle weakness and his ECG shows peaked T waves. Serum potassium is 6.3 mEq/L. Which medication was most likely started?",
+  "choices": {
+    "A": "Furosemide",
+    "B": "Hydrochlorothiazide",
+    "C": "Spironolactone",
+    "D": "Acetazolamide",
+    "E": "Digoxin"
+  },
+  "answer": "C",
+  "explanation": "Spironolactone is an aldosterone receptor antagonist acting on the collecting duct. Blocking aldosterone reduces Na+ reabsorption and K+ secretion, causing hyperkalemia — especially when combined with ACE inhibitors or ARBs. Loop and thiazide diuretics (A, B) and acetazolamide (D) cause hypokalemia.",
+  "pearl": "K+-sparing diuretics: spironolactone, eplerenone, amiloride, triamterene. Watch K+ with ACEi/ARB.",
+  "caption": "🩺 Question of the day: new HF med, peaked T waves, K+ 6.3. What was started? Drop your answer below 👇 Swipe for the explanation.\n\n#USMLE #Step1 #MedSchool #Pharmacology #BoardReview #MedStudent #Cardiology",
+  "first_comment": "✅ Answer: C — Spironolactone. Aldosterone blockade → ↓ K+ secretion → hyperkalemia."
+}
