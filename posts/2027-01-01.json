@@ -1,0 +1,17 @@
+{
+  "date": "2027-01-01",
+  "topic": "Microbiology",
+  "stem": "A 19-year-old college student has fever, sore throat, fatigue and posterior cervical lymphadenopathy. After starting amoxicillin, she develops a diffuse maculopapular rash. Splenomegaly is noted, and a heterophile antibody test is positive. Which cell type does the causative virus primarily infect?",
+  "choices": {
+    "A": "CD4+ T cells",
+    "B": "B cells",
+    "C": "CD8+ T cells",
+    "D": "Neutrophils",
+    "E": "Erythroid progenitors"
+  },
+  "answer": "B",
+  "explanation": "This is infectious mononucleosis from EBV, which infects B cells through CD21 (the CR2 receptor). The atypical lymphocytes on smear are reactive CD8+ T cells (C) responding to infected B cells, a classic trap. CD4+ T cells (A) are HIV's target, and erythroid progenitors (E) are parvovirus B19's.",
+  "pearl": "EBV binds CD21 on B cells; atypical lymphocytes are CD8+ T cells. Avoid contact sports with splenomegaly.",
+  "caption": "🩺 Question of the day: sore throat, posterior nodes, rash after amoxicillin and a positive heterophile test. Which cell does the virus infect? Drop your answer below 👇 Swipe for the explanation.\n\n📚 Want the full board review? Explore our courses → https://boardsrapidreview.com/courses (link in bio)\n\n#USMLE #Step1 #BoardReview #Microbiology #Virology #MedStudent",
+  "first_comment": "✅ Answer: B — B cells. EBV enters B cells via CD21; the atypical lymphocytes are reactive CD8+ T cells."
+}

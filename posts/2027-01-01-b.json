@@ -1,0 +1,17 @@
+{
+  "date": "2027-01-01",
+  "topic": "Renal",
+  "stem": "A 45-year-old man taking lithium for bipolar disorder has polyuria and polydipsia. Serum sodium is 146 mEq/L. His urine remains dilute after water deprivation and does not concentrate after desmopressin is given. Where is the primary defect?",
+  "choices": {
+    "A": "ADH release from the posterior pituitary",
+    "B": "Collecting duct response to ADH",
+    "C": "Hypothalamic thirst center",
+    "D": "Proximal tubule glucose reabsorption",
+    "E": "Thick ascending limb Na-K-2Cl transport"
+  },
+  "answer": "B",
+  "explanation": "Failure to concentrate urine even after desmopressin means the kidney cannot respond to ADH: nephrogenic diabetes insipidus. Lithium is a classic cause, impairing collecting duct V2-receptor signaling and aquaporin-2. Central DI (A) would respond to desmopressin. Primary polydipsia (C) concentrates urine with water deprivation.",
+  "pearl": "No response to desmopressin = nephrogenic DI. Causes: lithium, demeclocycline, hypercalcemia, hypokalemia.",
+  "caption": "🩺 Question #2: lithium, polyuria, and urine that won't concentrate — even after desmopressin. Where's the defect? Drop your answer below 👇 Swipe for the explanation.\n\n📚 Want the full board review? Explore our courses → https://boardsrapidreview.com/courses (link in bio)\n\n#USMLE #Step1 #BoardReview #Renal #Nephrology #Pharmacology #MedStudent",
+  "first_comment": "✅ Answer: B — Collecting duct response to ADH. No response to desmopressin = nephrogenic DI; lithium is a classic cause."
+}
