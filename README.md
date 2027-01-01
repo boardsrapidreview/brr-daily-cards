@@ -25,3 +25,13 @@ node render.js posts/2026-12-24.json
 | `first_comment` | yes | reveals the answer |
 
 The renderer refuses to write a card whose text overflows; shorten the text and rerun.
+
+## Tip cards
+
+A file with `"type": "tip"` renders one slide (`posts/<name>.png`) instead of a question carousel.
+Fields: `type`, `date`, `topic`, `title`, `body` (array of 3–5 short paragraphs; a leading
+`Label:` is highlighted), `pearl` (shown as "Exam tip"), `caption`.
+
+## Daily file names
+
+`D.json` (question 1), `D-b.json` (question 2), `D-tip1.json`, `D-tip2.json`.

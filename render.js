@@ -28,6 +28,9 @@ body{width:1080px;height:1350px;font-family:Inter,'DejaVu Sans',sans-serif;color
 .foot{margin-top:auto;display:flex;justify-content:space-between;align-items:center;font-size:26px;font-weight:600;color:#5b6575;padding-top:30px}
 .foot .h{color:#0f1b2d;font-weight:800}
 .swipe{color:#0e5c63;font-weight:700}
+.tipt{font-family:'Inter Display',Inter,sans-serif;font-size:var(--tt);font-weight:800;line-height:1.08;margin-bottom:34px;letter-spacing:-.01em}
+.body p{font-size:var(--bd);line-height:1.42;font-weight:450;margin-bottom:22px}
+.body p b{color:#0e5c63}
 `;
 
 function size(text, big, small, limit) {
@@ -56,23 +59,39 @@ function aSlide(p) {
     <div class="foot"><div class="h">@boardsrapidreview</div><div>Follow for a daily question</div></div></div>`;
 }
 
+function tipSlide(p) {
+  const text = p.body.join(' ');
+  const bd = text.length > 520 ? '28px' : text.length > 380 ? '31px' : '34px';
+  const tt = p.title.length > 48 ? '54px' : '64px';
+  const body = p.body.map((t) => `<p>${esc(t).replace(/^([^:]{2,40}):/, '<b>$1:</b>')}</p>`).join('');
+  return `<div class="wrap" style="--bd:${bd};--tt:${tt}"><div class="bar"></div>
+    <div class="head"><div class="tag">High-yield tip</div><div class="topic">${esc(p.topic)}</div></div>
+    <div class="tipt">${esc(p.title)}</div>
+    <div class="body">${body}</div>
+    ${p.pearl ? `<div class="pearl"><span>Exam tip</span>${esc(p.pearl)}</div>` : ''}
+    <div class="foot"><div class="h">@boardsrapidreview</div><div>Save this for review</div></div></div>`;
+}
+
 (async () => {
   const file = process.argv[2];
   if (!file) { console.error('usage: node render.js <post.json>'); process.exit(1); }
   const p = JSON.parse(fs.readFileSync(file, 'utf8'));
-  for (const k of ['topic', 'stem', 'choices', 'answer', 'explanation']) {
+  const isTip = p.type === 'tip';
+  const need = isTip ? ['topic', 'title', 'body'] : ['topic', 'stem', 'choices', 'answer', 'explanation'];
+  for (const k of need) {
     if (!p[k]) throw new Error(`missing field: ${k}`);
   }
-  if (!p.choices[p.answer]) throw new Error('answer letter not in choices');
+  if (!isTip && !p.choices[p.answer]) throw new Error('answer letter not in choices');
   const base = file.replace(/\.json$/, '');
+  const slides = isTip ? [['', tipSlide(p)]] : [['-q', qSlide(p)], ['-a', aSlide(p)]];
   const browser = await chromium.launch();
   const page = await browser.newPage({ viewport: { width: 1080, height: 1350 }, deviceScaleFactor: 1 });
-  for (const [suffix, body] of [['q', qSlide(p)], ['a', aSlide(p)]]) {
+  for (const [suffix, body] of slides) {
     await page.setContent(`<!DOCTYPE html><html><head><style>${css}</style></head><body>${body}</body></html>`);
     // Fail loudly if content overflows the card.
     const overflow = await page.evaluate(() => document.querySelector('.wrap').scrollHeight > 1350);
-    if (overflow) throw new Error(`${suffix} slide overflows; shorten the text`);
-    const out = `${base}-${suffix}.png`;
+    if (overflow) throw new Error(`${suffix || 'tip'} slide overflows; shorten the text`);
+    const out = `${base}${suffix}.png`;
     await page.screenshot({ path: out });
     console.log('wrote', out);
   }
