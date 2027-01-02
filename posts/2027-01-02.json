@@ -1,0 +1,17 @@
+{
+  "date": "2027-01-02",
+  "topic": "Immunology",
+  "stem": "A 3-year-old boy has had recurrent skin abscesses caused by Staphylococcus aureus and now has Aspergillus pneumonia. Biopsy shows granulomas. A nitroblue tetrazolium test fails to turn blue. Deficiency of which enzyme best explains his condition?",
+  "choices": {
+    "A": "Myeloperoxidase",
+    "B": "NADPH oxidase",
+    "C": "Adenosine deaminase",
+    "D": "Lysozyme",
+    "E": "Superoxide dismutase"
+  },
+  "answer": "B",
+  "explanation": "This is chronic granulomatous disease: NADPH oxidase deficiency prevents the respiratory burst, so phagocytes can't make superoxide (negative NBT test). Catalase-positive organisms like S. aureus and Aspergillus are the classic threats. Myeloperoxidase deficiency (A) is usually mild with a normal NBT test. ADA deficiency (C) causes SCID.",
+  "pearl": "CGD = NADPH oxidase defect → negative NBT, recurrent catalase-positive infections. Prophylaxis: TMP-SMX and itraconazole.",
+  "caption": "🩺 Question of the day: recurrent staph abscesses, Aspergillus pneumonia and a negative NBT test in a toddler. Which enzyme is missing? Drop your answer below 👇 Swipe for the explanation.\n\n📚 Want the full board review? Explore our courses → https://boardsrapidreview.com/courses (link in bio)\n\n#USMLE #Step1 #BoardReview #Immunology #Immunodeficiency #MedStudent",
+  "first_comment": "✅ Answer: B — NADPH oxidase. No respiratory burst = chronic granulomatous disease with catalase-positive infections."
+}
